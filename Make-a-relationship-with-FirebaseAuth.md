@@ -17,11 +17,6 @@ extension Firebase {
 
         dynamic var name: String = ""
 
-        override init() {
-            self.type = .individual
-            super.init()
-        }
-
         // MARK: -
         static let loggedInNotification: NSNotification.Name = NSNotification.Name(rawValue: "loggedInNotification")
 
