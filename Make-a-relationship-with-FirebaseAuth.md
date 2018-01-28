@@ -1,4 +1,4 @@
-# Make a relationship with FirebaseAuth
+# Firebase User
 
 Install `Firebase/Auth` with CocoaPods.
 
@@ -81,7 +81,7 @@ extension Firebase.User {
 }
 ```
 
-## Build relationship with Auth
+## Make relationship with Auth
 
 ```swift
 Auth.auth().signInAnonymously { (user, error) in
