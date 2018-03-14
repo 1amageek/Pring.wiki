@@ -1,0 +1,1 @@
+[Install](https://github.com/1amageek/Pring/wiki/Install)
