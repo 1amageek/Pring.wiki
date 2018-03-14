@@ -1,2 +1,2 @@
-- [Why Pring?](https://github.com/1amageek/Pring/wiki/Why-Pring%3F)
-- [Install](https://github.com/1amageek/Pring/wiki/Install)
+- [Installation](https://github.com/1amageek/Pring/wiki/Install)
+- [Introduction](https://github.com/1amageek/Pring/wiki/Introduction)
